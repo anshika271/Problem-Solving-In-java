@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="da27dfde-64e4-4ce0-924c-389da6bd2eb7" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="jar://$PROJECT_DIR$/../../../../Program Files/Java/jdk-24/lib/src.zip!/java.base/java/lang/Thread.java" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2vXDtEb02lOjp1UmOCVb1MUmluk" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.A.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ASCII_Range_character_Counter.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AmCat.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Array1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ArrayList1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Arrayrev.executor&quot;: &quot;Run&quot;,
+    &quot;Application.B.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BankInterestDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BasicSorting.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Basics.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BiFunction.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BiFunctionExample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BubbleSorting.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CheckMethod.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CheckMethod.java.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CommonInStringArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Constructor.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CountingSort.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Counting_sort_withStability.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DefaultValues.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Even.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Example.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ExceptionHandling.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FindTwoElement.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Find_ASCII_Value.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FunctionInterface.executor&quot;: &quot;Run&quot;,
+    &quot;Application.GreaterRightElemnet.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Height_Chcker.executor&quot;: &quot;Run&quot;,
+    &quot;Application.InFixToPrefix.executor&quot;: &quot;Run&quot;,
+    &quot;Application.InsertionSort.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Jumping_Numbers.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LS.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LargestNumInArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LinkedList1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Mark_Unused_element.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MaxProfit.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MaxiMumProfit.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Maximum_Subarray_Sum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Method.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MissingNumber.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Mod3.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Moves_all_zeroes.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MyRunnable.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Nani_House.executor&quot;: &quot;Run&quot;,
+    &quot;Application.OOPs.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PlaindromeAndReverse.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PracticeString.executor&quot;: &quot;Debug&quot;,
+    &quot;Application.PrintHash.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PrintPattern.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Pyramid.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ReArrarnge_Array.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Recursions.executor&quot;: &quot;Run&quot;,
+    &quot;Application.RemoveDuplicate.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ReverseArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ReverseArrayList.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ReverseString.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Reverse_Letters_Only.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Rotate_and_check_palindrome.executor&quot;: &quot;Run&quot;,
+    &quot;Application.RotationofArrayAtKthPosition.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SB.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SelectionSorting.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SingleInheritanceDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Sort_in_Linear.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Spilit_Into_Two_Equal_Parts.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StringRotationBySumOfDigit.executor&quot;: &quot;Run&quot;,
+    &quot;Application.String_1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Strings.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SumK.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TinyCount.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TwoDArrayList.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TwoPointer.executor&quot;: &quot;Run&quot;,
+    &quot;Application.amcat2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.armstrong.executor&quot;: &quot;Run&quot;,
+    &quot;Application.array.executor&quot;: &quot;Run&quot;,
+    &quot;Application.array1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.arrayList1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.basic.executor&quot;: &quot;Run&quot;,
+    &quot;Application.class_Position.executor&quot;: &quot;Run&quot;,
+    &quot;Application.constructorChaining.executor&quot;: &quot;Run&quot;,
+    &quot;Application.consucativeRepetition.executor&quot;: &quot;Run&quot;,
+    &quot;Application.count.executor&quot;: &quot;Run&quot;,
+    &quot;Application.counting_sort.executor&quot;: &quot;Run&quot;,
+    &quot;Application.dwl1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.dwl2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.findPrimeNumberUpToN.executor&quot;: &quot;Run&quot;,
+    &quot;Application.findSwapedElementInSortedArr.executor&quot;: &quot;Run&quot;,
+    &quot;Application.fn1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.function.executor&quot;: &quot;Run&quot;,
+    &quot;Application.functionPrime.executor&quot;: &quot;Run&quot;,
+    &quot;Application.functions.executor&quot;: &quot;Run&quot;,
+    &quot;Application.hashMap1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.hashset2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.inheritance.executor&quot;: &quot;Run&quot;,
+    &quot;Application.inheritance1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.insert_string_at_intervals.executor&quot;: &quot;Run&quot;,
+    &quot;Application.insertionInArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.jackedAray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.l1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.l2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.l3.executor&quot;: &quot;Run&quot;,
+    &quot;Application.l4.executor&quot;: &quot;Run&quot;,
+    &quot;Application.linear_search.executor&quot;: &quot;Run&quot;,
+    &quot;Application.linearserach.executor&quot;: &quot;Run&quot;,
+    &quot;Application.main12.executor&quot;: &quot;Run&quot;,
+    &quot;Application.main5.executor&quot;: &quot;Run&quot;,
+    &quot;Application.main6.executor&quot;: &quot;Run&quot;,
+    &quot;Application.main7.executor&quot;: &quot;Run&quot;,
+    &quot;Application.main8.executor&quot;: &quot;Run&quot;,
+    &quot;Application.majority.executor&quot;: &quot;Run&quot;,
+    &quot;Application.methodInterface.executor&quot;: &quot;Run&quot;,
+    &quot;Application.methodOverloading.executor&quot;: &quot;Run&quot;,
+    &quot;Application.mod3.executor&quot;: &quot;Run&quot;,
+    &quot;Application.multiarrayList.executor&quot;: &quot;Run&quot;,
+    &quot;Application.multilevel.executor&quot;: &quot;Run&quot;,
+    &quot;Application.nthNodeFromEnd.executor&quot;: &quot;Run&quot;,
+    &quot;Application.oops.executor&quot;: &quot;Run&quot;,
+    &quot;Application.palindrome.executor&quot;: &quot;Run&quot;,
+    &quot;Application.palindrome_and_reverse.executor&quot;: &quot;Run&quot;,
+    &quot;Application.palindrome_string.executor&quot;: &quot;Run&quot;,
+    &quot;Application.passingExample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.pattern.executor&quot;: &quot;Run&quot;,
+    &quot;Application.person.executor&quot;: &quot;Run&quot;,
+    &quot;Application.person3.executor&quot;: &quot;Run&quot;,
+    &quot;Application.pm1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.practice.executor&quot;: &quot;Run&quot;,
+    &quot;Application.practice1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.practice2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.practice3.executor&quot;: &quot;Run&quot;,
+    &quot;Application.prefixArr.executor&quot;: &quot;Run&quot;,
+    &quot;Application.prime.executor&quot;: &quot;Run&quot;,
+    &quot;Application.printArm.executor&quot;: &quot;Run&quot;,
+    &quot;Application.problem1MakeAnumber.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ptrn.executor&quot;: &quot;Run&quot;,
+    &quot;Application.quickSort.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ranking.executor&quot;: &quot;Run&quot;,
+    &quot;Application.removeduplicate.executor&quot;: &quot;Run&quot;,
+    &quot;Application.reverse.executor&quot;: &quot;Run&quot;,
+    &quot;Application.reverse_string.executor&quot;: &quot;Run&quot;,
+    &quot;Application.rng.executor&quot;: &quot;Run&quot;,
+    &quot;Application.rotation_of_String.executor&quot;: &quot;Run&quot;,
+    &quot;Application.sdd.executor&quot;: &quot;Run&quot;,
+    &quot;Application.seprateNegativeAndPositive.executor&quot;: &quot;Run&quot;,
+    &quot;Application.singleInheritance.executor&quot;: &quot;Run&quot;,
+    &quot;Application.sorts.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ss.executor&quot;: &quot;Run&quot;,
+    &quot;Application.stringCode.executor&quot;: &quot;Run&quot;,
+    &quot;Application.stringCommon.executor&quot;: &quot;Run&quot;,
+    &quot;Application.stringexmple.executor&quot;: &quot;Run&quot;,
+    &quot;Application.strip_character.executor&quot;: &quot;Run&quot;,
+    &quot;Application.sumPair.executor&quot;: &quot;Run&quot;,
+    &quot;Application.sum_merge.executor&quot;: &quot;Run&quot;,
+    &quot;Application.swap.executor&quot;: &quot;Run&quot;,
+    &quot;Application.swap1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.swap_element_in_2D.executor&quot;: &quot;Run&quot;,
+    &quot;Application.swapnumWithoutThirdVariable.executor&quot;: &quot;Run&quot;,
+    &quot;Application.theLastWord.executor&quot;: &quot;Run&quot;,
+    &quot;Application.twoDmatrix.executor&quot;: &quot;Run&quot;,
+    &quot;Application.unqueNumbers.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;com.intellij.ide.FileNotInSourceRootChecker.no.check&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/anshi/IdeaProjects/function/src/Main.java&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Application.CheckMethod.java">
+    <configuration name="BiFunction" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="BiFunction" />
+      <module name="function" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CheckMethod.java" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="CheckMethod" />
+      <module name="function" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CommonInStringArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="CommonInStringArray" />
+      <module name="function" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FunctionInterface" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="FunctionInterface" />
+      <module name="function" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="counting_sort" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ArrayPractice.Sorting.counting_sort" />
+      <module name="function" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ArrayPractice.Sorting.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="stringCommon" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="stringCommon" />
+      <module name="function" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.counting_sort" />
+        <item itemvalue="Application.CommonInStringArray" />
+        <item itemvalue="Application.stringCommon" />
+        <item itemvalue="Application.BiFunction" />
+        <item itemvalue="Application.FunctionInterface" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="da27dfde-64e4-4ce0-924c-389da6bd2eb7" name="Changes" comment="" />
+      <created>1744282743962</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1744282743962</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/DSATraining/Jumping_Numbers.java</url>
+          <line>3</line>
+          <properties class="DSATraining.Jumping_Numbers" method="jump">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
